@@ -172,12 +172,6 @@ if (condition){
 
 ## Github mangement
 
-- main 브랜치
-
- 메인(main): 메인 브랜치
-
- 기능(cherish뷰이름): 기능별 (뷰별) 로컬 브랜치 
-
 - 커밋 메세지는 다른 사람들이 봐도 이해할 수 있게 써주세요.
 
 - 풀리퀘스트를 통해 코드 리뷰를 해보아요.
@@ -186,9 +180,10 @@ if (condition){
 
 ```
 - Main
-   ├── cherishMainView(각 Local Branch)
-   ├── cherishAddView    
-   └── cherishWateringView
+- dev
+─ cherishMainView(각 Local Branch)
+─ cherishAddView    
+─ cherishWateringView
 ```
 
 <br>
