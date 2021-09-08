@@ -11,8 +11,8 @@
     - Gif 🗂
 
 🗂 Network
-		- APIModels 🗂
-		- APIServices 🗂
+    - APIModels 🗂
+    - APIServices 🗂
 
 🗂 Screens
     - AddUser 🗂
@@ -22,12 +22,11 @@
     - ...
 
 🗂 Supports
-		- info.plist
-		- GoogleService-Info.plist
+    - info.plist
+    - GoogleService-Info.plist
     - AppDelegate.swift
     - SceneDelegate.swift
     - Assets.xcassets
-
 ```
 
 <br>
