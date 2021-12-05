@@ -164,8 +164,8 @@ if (condition) {
 - main
 - dev
 - feat
-	─ #1
-	─ #2
+  - #1
+  - #2
 
 ```
 
