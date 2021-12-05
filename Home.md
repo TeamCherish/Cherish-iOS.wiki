@@ -84,7 +84,7 @@
 
 ### PR Rule
 
-* 1개 이상의 Approve가 일어났을 경우 머지해주세요.[설명](https://snowedev.github.io/2021/12/02/Git/git2/)
+* 1개 이상의 Approve가 일어났을 경우 머지해주세요. [[설명]](https://snowedev.github.io/2021/12/02/Git/git2/)
 * `main` - `dev` 간 머지: `Rebase and Merge`
 * `dev` - `feat` 간 머지: `Squash and Merge`
 
@@ -147,8 +147,8 @@
 
  - 다수의 행이라면 `/* */`를 사용합니다.
  - `// MARK:` 를 사용해서 연관된 코드를 마크업 하여 구분짓습니다.
-   - 마크업 주석을 활용하면 코드 상단의 경로 바를 통해서 이동이 가능합니다. [설명](https://0urtrees.tistory.com/13)
- - `///` 는 Quick Help 주석입니다. 부가적인 설명을 남깁니다. [설명](https://0urtrees.tistory.com/14)
+   - 마크업 주석을 활용하면 코드 상단의 경로 바를 통해서 이동이 가능합니다. [[설명]](https://0urtrees.tistory.com/13)
+ - `///` 는 Quick Help 주석입니다. 부가적인 설명을 남깁니다. [[설명]](https://0urtrees.tistory.com/14)
 
 <br>
 
