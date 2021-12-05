@@ -83,10 +83,10 @@
 ```
 
 ### PR Rule
-
 * 1개 이상의 Approve가 일어났을 경우 머지해주세요. [[설명]](https://snowedev.github.io/2021/12/02/Git/git2/)
 * `main` - `dev` 간 머지: `Rebase and Merge`
-* `dev` - `feat` 간 머지: `Squash and Merge`
+* `dev` - `feat` 간 머지: `Squash and Merge`  
+  <img width="20%" alt="image" src="https://user-images.githubusercontent.com/42789819/144752337-e5638061-2ef0-4211-bcae-07c03e81b1c2.png">
 
 <br>
 
